@@ -1,5 +1,16 @@
 [
  {
+  "date": "2026-11-21",
+  "type": "Event",
+  "title": "Soumik's Birthday",
+  "body": "Lab Party",
+  "link": null,
+  "image": "/assets/news/2026-11-21-soumik-s-birthday.jpg",
+  "issue": 1795248347637,
+  "addedBy": "Self-aware-Complex-Systems-Lab",
+  "added": "2026-11-21"
+ },
+ {
   "date": "2026-10-02",
   "type": "Paper accepted",
   "title": "WeedNet published in Nature Communications",
