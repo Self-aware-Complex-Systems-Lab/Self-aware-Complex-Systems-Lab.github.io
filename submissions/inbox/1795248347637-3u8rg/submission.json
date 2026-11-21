@@ -1,0 +1,15 @@
+{
+ "kind": "[News]",
+ "title": "Soumik's Birthday",
+ "fields": {
+  "Type": "Event",
+  "Headline": "Soumik's Birthday",
+  "Details": "Lab Party",
+  "Date": "2026-11-21"
+ },
+ "images": {
+  "Image (optional)": [
+   "image-1.jpg"
+  ]
+ }
+}
