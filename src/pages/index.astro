@@ -6,6 +6,8 @@ import { people } from '../lib/people';
 import { publications, pubByKey } from '../lib/publications';
 import featuredData from '../data/featured-publications.json';
 import news from '../data/news.json';
+import curatedGallery from '../data/gallery.json';
+import galleryUploads from '../data/gallery-uploads.json';
 import { SITE, CURRENT_CATEGORIES, ALUMNI_CATEGORIES, withLinks } from '../lib/site';
 
 const about = home.find((s) => s.heading === 'About Us')!;
@@ -20,6 +22,18 @@ const featured = featuredData.featured.map((f) => ({ ...pubByKey.get(f.key)!, ba
 const authorsShort = (a: string | null) => { const l = (a ?? '').split(/\s+and\s+/).map((x) => x.trim()).filter(Boolean); return l.length > 4 ? `${l.slice(0, 3).join(', ')}, et al.` : l.join(', '); };
 const latest = publications.filter((p) => p.category !== 'preprints' && p.year)
   .sort((a, b) => when(b).localeCompare(when(a))).slice(0, 6);
+// Hero slideshow: the group photo first, then the newest dated photos from the gallery and from news items.
+type Photo = { src: string; size: number[]; caption: string; date: string | null };
+type NewsItem = { date: string; type?: string | null; title: string; link?: string | null; image?: string | null; imageSize?: number[] | null };
+const newsItems = news as unknown as NewsItem[];
+const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+const stamp = (d: string | null) => { if (!d) return 0; const m = /^(\d{4})-(\d{2})/.exec(d); const t = m ? Date.parse(`${d}T00:00:00`) : Date.parse(`1 ${d}`); return Number.isNaN(t) ? 0 : t; };
+const newsPhotos: Photo[] = newsItems.filter((n) => n.image).map((n) => ({ src: n.image!, size: n.imageSize ?? [1600, 1200], caption: n.title, date: n.date }));
+const recent = [...newsPhotos, ...(galleryUploads as unknown as Photo[]), ...(curatedGallery as unknown as Photo[])]
+  .filter((g) => g.date && g.src !== hero.src).sort((a, b) => stamp(b.date) - stamp(a.date));
+const slides: Photo[] = [{ src: hero.src, size: hero.size, caption: 'SCSLab members', date: null },
+  ...recent.filter((g, i, arr) => arr.findIndex((x) => x.src === g.src) === i).slice(0, 4)];
+const monthYear = (d: string) => { const m = /^(\d{4})-(\d{2})/.exec(d); return m ? `${MONTHS[Number(m[2]) - 1].slice(0, 3)} ${m[1]}` : d; };
 ---
 <Base title="SCSLab"
   description="The Self-aware Complex Systems Laboratory (SCSLab) at Iowa State University, led by Prof. Soumik Sarkar: machine learning for autonomous perception and decision-making in complex cyber-physical systems."
@@ -38,12 +52,27 @@ const latest = publications.filter((p) => p.category !== 'preprints' && p.year)
         <a href="/publications/" class="rounded border border-cardinal px-4 py-2 no-underline">Publications</a>
       </div>
     </div>
-    <figure class="lg:col-span-3">
-      <img src={hero.src} alt="SCSLab members, group photo" width={hero.size[0]} height={hero.size[1]} class="w-full rounded-lg shadow-sm" />
+    <figure class="lg:col-span-3 relative" data-slideshow aria-roledescription="carousel" aria-label="Lab photos">
+      <div class="relative w-full overflow-hidden rounded-lg shadow-sm bg-line" style={`aspect-ratio: ${hero.size[0]} / ${hero.size[1]}`}>
+        {slides.map((g, i) => (
+          <img src={g.src} alt={i === 0 ? 'SCSLab members, group photo' : g.caption} width={g.size[0]} height={g.size[1]}
+            loading={i === 0 ? 'eager' : 'lazy'} decoding="async" data-slide={i}
+            class={`absolute inset-0 h-full w-full object-cover transition-opacity duration-700 ${i === 0 ? 'opacity-100' : 'opacity-0'}`} aria-hidden={i === 0 ? 'false' : 'true'} />
+        ))}
+      </div>
+      <figcaption class="mt-2 flex items-center justify-between gap-3 text-sm text-muted">
+        <span data-slide-caption aria-live="polite">{slides[0].caption}</span>
+        <span class="flex gap-2">
+          {slides.map((g, i) => (
+            <button type="button" data-dot={i} aria-label={`Show photo ${i + 1}: ${g.caption}`}
+              class={`h-2.5 w-2.5 rounded-full border border-cardinal transition-colors ${i === 0 ? 'bg-cardinal' : 'bg-transparent'}`}></button>
+          ))}
+        </span>
+      </figcaption>
     </figure>
   </section>
 
-  <section class="mt-14 grid lg:grid-cols-3 gap-10">
+  <section data-reveal class="mt-14 grid lg:grid-cols-3 gap-10">
     <div class="lg:col-span-2">
       <h2 class="text-2xl font-bold">About Us</h2>
       <p class="mt-3 leading-relaxed">{intro}</p>
@@ -54,36 +83,43 @@ const latest = publications.filter((p) => p.category !== 'preprints' && p.year)
     </div>
   </section>
 
-  <section class="mt-14 grid sm:grid-cols-3 gap-4 text-center">
-    <a href="/people/" class="bg-white border border-line rounded-lg p-5 no-underline text-ink hover:border-cardinal"><span class="block text-3xl font-bold text-cardinal">{nCurrent}</span>members listed</a>
-    <a href="/alumni/" class="bg-white border border-line rounded-lg p-5 no-underline text-ink hover:border-cardinal"><span class="block text-3xl font-bold text-cardinal">{nAlumni}</span>alumni listed</a>
-    <a href="/publications/" class="bg-white border border-line rounded-lg p-5 no-underline text-ink hover:border-cardinal"><span class="block text-3xl font-bold text-cardinal">{publications.length}</span>publications</a>
+  <section data-reveal class="mt-14 grid sm:grid-cols-3 gap-4 text-center">
+    <a href="/people/" class="bg-white border border-line rounded-lg p-5 no-underline text-ink hover:border-cardinal hover:-translate-y-0.5 hover:shadow-md transition"><span class="block text-3xl font-bold text-cardinal" data-count={nCurrent}>{nCurrent}</span>members listed</a>
+    <a href="/alumni/" class="bg-white border border-line rounded-lg p-5 no-underline text-ink hover:border-cardinal hover:-translate-y-0.5 hover:shadow-md transition"><span class="block text-3xl font-bold text-cardinal" data-count={nAlumni}>{nAlumni}</span>alumni listed</a>
+    <a href="/publications/" class="bg-white border border-line rounded-lg p-5 no-underline text-ink hover:border-cardinal hover:-translate-y-0.5 hover:shadow-md transition"><span class="block text-3xl font-bold text-cardinal" data-count={publications.length}>{publications.length}</span>publications</a>
   </section>
 
-  <section class="mt-14" aria-labelledby="news">
+  <section data-reveal class="mt-14" aria-labelledby="news">
     <div class="flex items-baseline justify-between gap-4">
       <h2 id="news" class="text-2xl font-bold">Latest news</h2>
       <a href="/news/" class="text-sm">All news →</a>
     </div>
     <ul class="mt-5 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
-      {news.slice(0, 4).map((n) => (
-        <li class="bg-white border border-line rounded-lg p-4 flex flex-col">
+      {newsItems.slice(0, 4).map((n) => (
+        <li class="bg-white border border-line rounded-lg overflow-hidden flex flex-col hover:-translate-y-0.5 hover:shadow-md hover:border-cardinal transition">
+          {n.image && <img src={n.image} alt={n.title} loading="lazy" decoding="async" width={n.imageSize?.[0] ?? 1600} height={n.imageSize?.[1] ?? 1200} class="h-32 w-full object-cover" />}
+          <div class="p-4 flex flex-col flex-1">
           <span class="text-xs font-semibold uppercase tracking-wide text-cardinal">{n.type}</span>
           <a href={n.link ?? '/news/'} rel="noopener" class="mt-1 font-semibold leading-snug no-underline hover:underline text-ink">{n.title}</a>
-          <span class="mt-auto pt-2 text-xs text-muted">{new Date(n.date + 'T00:00:00').toLocaleDateString('en-US', { month: 'short', year: 'numeric' })}</span>
+          <span class="mt-auto pt-2 text-xs text-muted">{monthYear(n.date)}</span>
+          </div>
         </li>
       ))}
     </ul>
   </section>
 
-  <section class="mt-14" aria-labelledby="featured">
+  <section data-reveal class="mt-14" aria-labelledby="featured">
     <div class="flex items-baseline justify-between gap-4">
-      <h2 id="featured" class="text-2xl font-bold">Featured publications</h2>
+      <h2 id="featured" class="text-2xl font-bold">Publications</h2>
       <a href="/publications/" class="text-sm">All publications →</a>
     </div>
-    <ul class="mt-5 grid grid-cols-1 md:grid-cols-2 gap-4">
+    <div role="tablist" aria-label="Publication list" class="mt-4 flex gap-2">
+      <button type="button" role="tab" aria-selected="true" data-pubtab="featured" class="pub-tab rounded-full border border-line px-3 py-1 text-sm aria-selected:bg-cardinal aria-selected:text-white aria-selected:border-cardinal">Featured</button>
+      <button type="button" role="tab" aria-selected="false" data-pubtab="latest" class="pub-tab rounded-full border border-line px-3 py-1 text-sm aria-selected:bg-cardinal aria-selected:text-white aria-selected:border-cardinal">Latest</button>
+    </div>
+    <ul class="mt-5 grid grid-cols-1 md:grid-cols-2 gap-4" data-publist="featured">
       {featured.map((p) => (
-        <li class="bg-white border border-line rounded-lg p-5 flex flex-col">
+        <li class="bg-white border border-line rounded-lg p-5 flex flex-col hover:shadow-md hover:border-cardinal transition">
           <span class="self-start rounded bg-cardinal text-white text-xs font-semibold px-2 py-0.5">{p.badge}{p.year ? ` · ${p.year}` : ''}</span>
           <a href={p.url ?? '/publications/'} rel="noopener" class="mt-2 font-semibold leading-snug no-underline hover:underline">{p.displayTitle ?? p.title}</a>
           <p class="mt-1 text-sm text-muted">{authorsShort(p.authors)}</p>
@@ -96,9 +132,18 @@ const latest = publications.filter((p) => p.category !== 'preprints' && p.year)
         </li>
       ))}
     </ul>
+    <ul class="mt-5 grid grid-cols-1 md:grid-cols-2 gap-4" data-publist="latest" hidden>
+      {latest.map((p) => (
+        <li class="bg-white border border-line rounded-lg p-5 flex flex-col hover:shadow-md hover:border-cardinal transition">
+          <span class="self-start rounded border border-cardinal text-cardinal text-xs font-semibold px-2 py-0.5">{p.year}</span>
+          <a href={p.url ?? '/publications/'} rel="noopener" class="mt-2 font-semibold leading-snug no-underline hover:underline">{p.title}</a>
+          <p class="mt-1 text-sm text-muted">{authorsShort(p.authors)}</p>
+        </li>
+      ))}
+    </ul>
   </section>
 
-  <section class="mt-14" aria-labelledby="sponsors">
+  <section data-reveal class="mt-14" aria-labelledby="sponsors">
     <h2 id="sponsors" class="text-2xl font-bold">Sponsors</h2>
     <ul class="mt-5 grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-4 items-center">
       {assets.sponsors.map((s) => (
@@ -109,4 +154,55 @@ const latest = publications.filter((p) => p.category !== 'preprints' && p.year)
       <li class="bg-white border border-line rounded-lg p-3 h-24 flex items-center justify-center text-center font-serif font-bold leading-tight text-cardinal">Regents<br />Innovation<br />Funds</li>
     </ul>
   </section>
+  <script>
+    const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    // Hero slideshow
+    const show = document.querySelector<HTMLElement>('[data-slideshow]');
+    if (show) {
+      const imgs = [...show.querySelectorAll<HTMLImageElement>('[data-slide]')];
+      const dots = [...show.querySelectorAll<HTMLButtonElement>('[data-dot]')];
+      const cap = show.querySelector<HTMLElement>('[data-slide-caption]');
+      let cur = 0; let timer: number | undefined;
+      const go = (i: number) => {
+        cur = (i + imgs.length) % imgs.length;
+        imgs.forEach((im, k) => { im.classList.toggle('opacity-100', k === cur); im.classList.toggle('opacity-0', k !== cur); im.setAttribute('aria-hidden', String(k !== cur)); });
+        dots.forEach((d, k) => { d.classList.toggle('bg-cardinal', k === cur); d.classList.toggle('bg-transparent', k !== cur); });
+        if (cap) cap.textContent = imgs[cur].alt === 'SCSLab members, group photo' ? 'SCSLab members' : imgs[cur].alt;
+      };
+      const start = () => { if (!reduce && imgs.length > 1) timer = window.setInterval(() => go(cur + 1), 5000); };
+      const stop = () => window.clearInterval(timer);
+      dots.forEach((d, k) => d.addEventListener('click', () => { stop(); go(k); start(); }));
+      show.addEventListener('mouseenter', stop); show.addEventListener('mouseleave', start);
+      show.addEventListener('focusin', stop); show.addEventListener('focusout', start);
+      start();
+    }
+    // Count-up statistics
+    const counters = [...document.querySelectorAll<HTMLElement>('[data-count]')];
+    const countUp = (el: HTMLElement) => {
+      const target = Number(el.dataset.count); if (reduce || !target) return;
+      const t0 = performance.now(); const dur = 900;
+      const step = (t: number) => { const k = Math.min(1, (t - t0) / dur); el.textContent = String(Math.round(target * (1 - Math.pow(1 - k, 3)))); if (k < 1) requestAnimationFrame(step); };
+      requestAnimationFrame(step);
+    };
+    // Publications: Featured / Latest
+    const ptabs = [...document.querySelectorAll<HTMLButtonElement>('.pub-tab')];
+    ptabs.forEach((t) => t.addEventListener('click', () => {
+      ptabs.forEach((x) => x.setAttribute('aria-selected', String(x === t)));
+      document.querySelectorAll<HTMLElement>('[data-publist]').forEach((l) => { l.hidden = l.dataset.publist !== t.dataset.pubtab; });
+    }));
+    // Fade sections in on scroll; start counters when they appear
+    if ('IntersectionObserver' in window && !reduce) {
+      const io = new IntersectionObserver((entries) => entries.forEach((e) => {
+        if (!e.isIntersecting) return;
+        const el = e.target as HTMLElement;
+        el.classList.remove('opacity-0', 'translate-y-4');
+        el.querySelectorAll<HTMLElement>('[data-count]').forEach(countUp);
+        io.unobserve(el);
+      }), { threshold: 0.15 });
+      document.querySelectorAll<HTMLElement>('[data-reveal]').forEach((el) => {
+        if (el.getBoundingClientRect().top < window.innerHeight) { el.querySelectorAll<HTMLElement>('[data-count]').forEach(countUp); return; }
+        el.classList.add('opacity-0', 'translate-y-4', 'transition', 'duration-700'); io.observe(el);
+      });
+    }
+  </script>
 </Base>

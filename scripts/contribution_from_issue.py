@@ -107,16 +107,19 @@ def news(issue, f, token):
     headline = get(f, "headline")
     if not headline: return 2, "A headline is required."
     date = get(f, "date") or TODAY
-    image = None
+    if news_exists(headline, date): return 0, "This news item is already on the website."
+    image, size = None, None
     urls = image_urls(get(f, "image") or "")
     if urls:
         stem = f"{date}-{slugify(headline)}"
-        try: save_image(urls[0], ROOT / "public/assets/news", stem, token); image = f"/assets/news/{stem}.jpg"
+        try: size = save_image(urls[0], ROOT / "public/assets/news", stem, token); image = f"/assets/news/{stem}.jpg"
         except Exception as e: print("image skipped", e)
     item = {"date": date, "type": get(f, "type"), "title": headline, "body": get(f, "details"), "link": get(f, "link"), "image": image,
-            "issue": issue["number"], "addedBy": issue["user"]["login"], "added": TODAY}
-    if not add_news(item): return 0, "This news item is already on the website."
-    return 0, "News published on the [home page](https://self-aware-complex-systems-lab.github.io/) and [News](https://self-aware-complex-systems-lab.github.io/news/)."
+            "imageSize": list(size) if size else None, "issue": issue["number"], "addedBy": issue["user"]["login"], "added": TODAY}
+    add_news(item)
+    where = "the [home page](https://self-aware-complex-systems-lab.github.io/) and [News](https://self-aware-complex-systems-lab.github.io/news/)"
+    if image: where += ", and its photo is in the [gallery](https://self-aware-complex-systems-lab.github.io/gallery/)"
+    return 0, f"News published on {where}."
 
 
 def publication(issue, f, token):
@@ -204,10 +207,18 @@ def add_links(person, f):
     return len(new)
 
 
+def news_exists(title, date):
+    """Same news item: identical title, or a near-identical title (ratio >= 0.8) on the same date.
+    Checked before any image is saved, so a duplicate leaves no orphan file."""
+    for n in load("news.json", []):
+        if norm(n["title"]) == norm(title): return True
+        if str(n.get("date")) == str(date) and difflib.SequenceMatcher(None, norm(n["title"]), norm(title)).ratio() >= 0.8: return True
+    return False
+
+
 def add_news(item):
+    if news_exists(item["title"], item["date"]): return False
     items = load("news.json", [])
-    if any(norm(n["title"]) == norm(item["title"]) or difflib.SequenceMatcher(None, norm(n["title"]), norm(item["title"])).ratio() >= 0.8 for n in items):
-        return False
     dump("news.json", sorted([item] + items, key=lambda x: str(x.get("date")), reverse=True))
     return True
 
