@@ -10,7 +10,7 @@ Issue title prefix decides the type:
   [Grant]        -> new grant on the PI page + CV (duplicate titles detected), optional announcement link, news item
   [Award]        -> award news item; awards to Prof. Sarkar also go to Honors & Awards (duplicates detected)
 
-Images: downloaded, auto-rotated, ALL metadata removed (incl. GPS), resized to <= 2000 px, saved as JPEG.
+Images: downloaded, auto-rotated, ALL metadata removed (incl. GPS), resized to <= 2000 px, then up to 2x the largest display box (1950 x 1056), saved as JPEG tagged 600 dpi.
 Writes contribution-result.md (comment text). Exit 0 = applied, 2 = nothing usable, 3 = needs human review.
 """
 import datetime as dt
@@ -28,6 +28,7 @@ from PIL import Image, ImageOps
 ROOT = Path(__file__).resolve().parents[1]
 D = ROOT / "src/data"
 MAX_SIDE = 2000
+MIN_COVER = (1950, 1056)
 TODAY = dt.date.today().isoformat()
 KIND_TO_CATEGORY = {
     "Conference presentation or poster": "Conferences & events", "Graduation or thesis defense": "Graduations & defenses",
@@ -71,8 +72,13 @@ def save_image(url, dest_dir, stem, token):
         im = Image.open(io.BytesIO(r.read()))
     im = ImageOps.exif_transpose(im).convert("RGB")
     im.thumbnail((MAX_SIDE, MAX_SIDE))
+    # Site rule: every image is tagged 600 dpi and has at least 2x its largest display size.
+    # The largest box a photo can land in is the home hero (975 x 528 CSS px), so cover 1950 x 1056.
+    up = max(MIN_COVER[0] / im.width, MIN_COVER[1] / im.height)
+    if up > 1:
+        im = im.resize((round(im.width * up), round(im.height * up)), Image.LANCZOS)
     dest_dir.mkdir(parents=True, exist_ok=True)
-    im.save(dest_dir / f"{stem}.jpg", "JPEG", quality=85, optimize=True, progressive=True)
+    im.save(dest_dir / f"{stem}.jpg", "JPEG", quality=90, optimize=True, progressive=True, dpi=(600, 600))
     return im.size
 
 

@@ -4,95 +4,95 @@
    "src": "/assets/research/research-unnamed.png",
    "manifestId": "research#002",
    "size": [
-    1280,
-    1280
+    2464,
+    2464
    ]
   },
   "Learning And Inference In Cyber-Physical Systems (CPS)": {
    "src": "/assets/research/research-learning-and-inference-in-cyber-physical-systems-cps.png",
    "manifestId": "research#003",
    "size": [
-    291,
-    300
+    1339,
+    1380
    ]
   },
   "Data Analytics and Machine Learning for Plant Science and Agricultural Applications": {
    "src": "/assets/research/research-data-analytics-and-machine-learning-for-plant-science-and-ag.png",
    "manifestId": "research#004",
    "size": [
-    198,
-    179
+    1338,
+    1210
    ]
   },
   "Pattern Discovery In Large-Scale Simulation Data": {
    "src": "/assets/research/research-pattern-discovery-in-large-scale-simulation-data.png",
    "manifestId": "research#005",
    "size": [
-    300,
-    300
+    1338,
+    1338
    ]
   },
   "Decision Support Systems": {
    "src": "/assets/research/research-decision-support-systems.png",
    "manifestId": "research#006",
    "size": [
-    287,
-    300
+    1338,
+    1399
    ]
   },
   "Smart Buildings and Smart Cities": {
    "src": "/assets/research/research-smart-buildings-and-smart-cities.png",
    "manifestId": "research#007",
    "size": [
-    285,
-    300
+    1338,
+    1408
    ]
   },
   "Distributed Optimization": {
    "src": "/assets/research/research-distributed-optimization.png",
    "manifestId": "research#008",
    "size": [
-    209,
-    103
+    1339,
+    660
    ]
   },
   "Health Monitoring and Prognostics": {
    "src": "/assets/research/research-health-monitoring-and-prognostics.png",
    "manifestId": "research#009",
    "size": [
-    300,
-    300
+    1338,
+    1338
    ]
   },
   "Image Processing and Enhancement Algorithms": {
    "src": "/assets/research/research-image-processing-and-enhancement-algorithms.png",
    "manifestId": "research#010",
    "size": [
-    250,
-    250
+    1338,
+    1338
    ]
   },
   "Machine Learning & GPU Accelerated Tools for Manufacturing Processes": {
    "src": "/assets/research/research-machine-learning-gpu-accelerated-tools-for-manufacturing-pro.png",
    "manifestId": "research#011",
    "size": [
-    201,
-    127
+    1339,
+    846
    ]
   },
   "Robotics and Self-Driving Cars": {
    "src": "/assets/research/research-robotics-and-self-driving-cars.jpg",
    "manifestId": "research#012",
    "size": [
-    728,
-    806
+    1339,
+    1482
    ]
   }
  },
  "sponsors": [
   {
    "name": "National Science Foundation (NSF)",
-   "src": "/assets/sponsors/nsf.gif",
+   "src": "/assets/sponsors/nsf.png",
    "manifestId": "home#003",
    "size": [
     800,
@@ -164,7 +164,7 @@
   },
   {
    "name": "Iowa State University",
-   "src": "/assets/sponsors/iowa-state-university.gif",
+   "src": "/assets/sponsors/iowa-state-university.png",
    "manifestId": "home#011",
    "size": [
     1083,
@@ -214,8 +214,8 @@
    "src": "/assets/gallery/lab-group-photo-storefront.jpg",
    "manifestId": "home#002",
    "size": [
-    1280,
-    693
+    1950,
+    1056
    ],
    "originalPage": "https://sites.google.com/view/scslab-isu/home"
   },
@@ -234,8 +234,8 @@
    "src": "/assets/gallery/lab-celebration.jpg",
    "manifestId": "home#017",
    "size": [
-    1100,
-    681
+    1211,
+    750
    ],
    "originalPage": "https://sites.google.com/view/scslab-isu/home"
   },
@@ -244,8 +244,8 @@
    "src": "/assets/gallery/lab-group-photo-indoor.jpg",
    "manifestId": "home#018",
    "size": [
-    1066,
-    800
+    1210,
+    908
    ],
    "originalPage": "https://sites.google.com/view/scslab-isu/home"
   }
