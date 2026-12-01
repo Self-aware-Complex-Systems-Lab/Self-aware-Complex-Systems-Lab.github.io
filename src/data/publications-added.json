@@ -985,5 +985,100 @@
   "retrieval": [
    "auto-match:A5101953320 (Iowa State; co-authors Qisai Liu, Zhanhong Jiang)"
   ]
+ },
+ {
+  "category": "preprints",
+  "categoryLabel": "Preprints",
+  "number": null,
+  "title": "Deep InSight: A Driver-State Estimation Platform for Processing Naturalistic Driving Data",
+  "authors": "Anuj Sharma and Soumik Sarkar and Chinmay Hegde and Koray Ozcan and Senem Velipasalar and Matthew Rizzo and Jennifer Merickel and Yaw Adu-Gyamfi",
+  "venue": "ROSA P",
+  "year": 2024,
+  "date": "2024-01-01",
+  "type": "article",
+  "citationsAsOfArchive": null,
+  "url": "https://rosap.ntl.bts.gov/view/dot/79628",
+  "doi": null,
+  "source": "OpenAlex (auto, 2026-12-01)",
+  "openalex": "https://openalex.org/W7233692267",
+  "retrieval": [
+   "orcid:0000-0002-6775-9199"
+  ]
+ },
+ {
+  "category": "journals",
+  "categoryLabel": "Journal Articles",
+  "number": null,
+  "title": "Carrying capacity studies for a nature-based tourism destination in the Indian Sundarbans",
+  "authors": "Suchandra Bardhan and Soumik Sarkar",
+  "venue": "International Journal of Advanced Natural Sciences and Engineering Researches",
+  "year": 2024,
+  "date": "2024-02-18",
+  "type": "article",
+  "citationsAsOfArchive": null,
+  "url": "https://as-proceeding.com/index.php/ijanser/article/view/1685",
+  "doi": null,
+  "source": "OpenAlex (auto, 2026-12-01)",
+  "openalex": "https://openalex.org/W7217518346",
+  "retrieval": [
+   "orcid:0000-0002-6775-9199"
+  ]
+ },
+ {
+  "category": "preprints",
+  "categoryLabel": "Preprints",
+  "number": null,
+  "title": "Crossmodal learning for Crop Canopy Trait Estimation",
+  "authors": "Timilehin T. Ayanlade and Anirudha Powadi and Talukder Zaki Jubery and Baskar Ganapathysubramanian and Soumik Sarkar",
+  "venue": "arXiv",
+  "year": 2025,
+  "date": "2025-11-20",
+  "type": "preprint",
+  "citationsAsOfArchive": null,
+  "url": "https://doi.org/10.48550/arxiv.2511.16031",
+  "doi": "10.48550/arxiv.2511.16031",
+  "source": "OpenAlex (auto, 2026-12-01)",
+  "openalex": "https://openalex.org/W7106222668",
+  "retrieval": [
+   "orcid:0000-0002-6775-9199"
+  ]
+ },
+ {
+  "category": "preprints",
+  "categoryLabel": "Preprints",
+  "number": null,
+  "title": "Proximal Preference Optimization: A Unified Framework for Stable and Reward-Free Alignment",
+  "authors": "Qisai Liu and Zhanhong Jiang and Zahid Hasan and Soumik Sarkar",
+  "venue": "arXiv",
+  "year": 2026,
+  "date": "2026-11-07",
+  "type": "preprint",
+  "citationsAsOfArchive": null,
+  "url": "https://doi.org/10.48550/arxiv.2611.10785",
+  "doi": "10.48550/arxiv.2611.10785",
+  "source": "OpenAlex (auto, 2026-12-01)",
+  "openalex": "https://openalex.org/W7225731188",
+  "retrieval": [
+   "auto-match:A5101953320 (Iowa State; co-authors Qisai Liu, Zhanhong Jiang)"
+  ]
+ },
+ {
+  "category": "preprints",
+  "categoryLabel": "Preprints",
+  "number": null,
+  "title": "MACE: Memory-Augmented Crop-Disease Evaluation of Frozen Vision-Language Models",
+  "authors": "Tirtho Roy and Shreyan Ganguly and Muhammad Arshad and Nikhil Bhattacharya and Soumik Sarkar",
+  "venue": "arXiv",
+  "year": 2026,
+  "date": "2026-11-21",
+  "type": "preprint",
+  "citationsAsOfArchive": null,
+  "url": "https://doi.org/10.48550/arxiv.2611.28573",
+  "doi": "10.48550/arxiv.2611.28573",
+  "source": "OpenAlex (auto, 2026-12-01)",
+  "openalex": "https://openalex.org/W7239358005",
+  "retrieval": [
+   "auto-match:A5101953320 (Iowa State; co-authors Muhammad Arshad, Shreyan Ganguly, Tirtho Roy)"
+  ]
  }
 ]

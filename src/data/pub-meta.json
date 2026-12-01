@@ -1,6 +1,6 @@
 {
  "source": "OpenAlex corresponding_author_ids",
- "collected": "2026-11-09",
+ "collected": "2026-12-01",
  "byTitle": {
   "faulttolerantoptimalcontrolofabuildinghvacsystem": {
    "corresponding": [
@@ -37,6 +37,13 @@
     "Asok Ray"
    ],
    "doi": "10.1177/0954410012468391"
+  },
+  "symbolicdynamicanalysisoftransienttimeseriesforfaultdetectioningasturbineengines": {
+   "corresponding": [
+    "Kushal Mukherjee",
+    "Soumik Sarkar"
+   ],
+   "doi": "10.1115/1.4007699"
   },
   "reviewandcomparativeevaluationofsymbolicdynamicfilteringfordetectionofanomalypatterns": {
    "corresponding": [
@@ -121,17 +128,6 @@
     "Soumik Sarkar"
    ],
    "doi": "10.1016/j.sigpro.2018.04.025"
-  },
-  "apassivitybasedpowershapingcontrolofbuildinghvacsystems": {
-   "corresponding": [
-    "Venkatesh Chinde",
-    "Krishna Chaitanya Kosaraju",
-    "Atul G. Kelkar",
-    "Ramkrishna Pasumarthy",
-    "Soumik Sarkar",
-    "N. M. Singh"
-   ],
-   "doi": "10.1115/1.4036885"
   },
   "anunsupervisedanomalydetectionapproachusingenergybasedspatiotemporalgraphicalmodeling": {
    "corresponding": [
@@ -248,7 +244,6 @@
   },
   "plantdiseaseidentificationusingexplainable3ddeeplearningonhyperspectralimages": {
    "corresponding": [
-    "Asheesh Kumar Singh",
     "Soumik Sarkar",
     "Arti Singh",
     "Baskar Ganapathysubramanian"
@@ -280,6 +275,12 @@
    ],
    "doi": "10.1038/s41598-019-54707-9"
   },
+  "trafficsensorhealthmonitoringusingspatiotemporalgraphicalmodeling": {
+   "corresponding": [
+    "Soumik Sarkar"
+   ],
+   "doi": "10.36001/ijphm.2018.v9i1.2701"
+  },
   "treecompositionmappingandenvironmentalroleofsmallnaturalareasindenseurbansettingcasestudyofjadavpuruniversitycampusinindia": {
    "corresponding": [
     "Suchandra Bardhan"
@@ -292,9 +293,14 @@
    ],
    "doi": "10.17577/ijertv8is120278"
   },
+  "spatiotemporallyconstrainedactionspaceattacksondeepreinforcementlearningagents": {
+   "corresponding": [
+    "Soumik Sarkar"
+   ],
+   "doi": null
+  },
   "computervisionandmachinelearningenabledsoybeanrootphenotypingpipeline": {
    "corresponding": [
-    "Arti Singh",
     "Baskar Ganapathysubramanian",
     "Asheesh Kumar Singh"
    ],
@@ -312,6 +318,13 @@
    ],
    "doi": "10.31274/3d9ea6a4.29d4d6d9"
   },
+  "datadrivenperformancemonitoringofdynamicalsystemsusinggrangercausalgraphicalmodels": {
+   "corresponding": [
+    "Homagni Saha",
+    "Soumik Sarkar"
+   ],
+   "doi": "10.1115/1.4046673"
+  },
   "howusefulisactivelearningforimagebasedplantphenotyping": {
    "corresponding": [
     "Soumik Sarkar",
@@ -321,7 +334,6 @@
   },
   "soybeanrootsystemarchitecturetraitstudythroughgenotypicphenotypicandshapebasedclusters": {
    "corresponding": [
-    "Arti Singh",
     "Baskar Ganapathysubramanian",
     "Asheesh Kumar Singh"
    ],
@@ -414,25 +426,11 @@
    ],
    "doi": "10.1038/s43588-021-00045-8"
   },
-  "interpretabledeeplearningformonitoringcombustioninstability": {
+  "prognosticsofcombustioninstabilitiesfromhispeedflamevideousingadeepconvolutionalselectiveautoencoder": {
    "corresponding": [
-    "Tryambak Gangopadhyay",
-    "Sin Yong Tan",
-    "Anthony C. LoCurto",
-    "James Michael",
-    "Soumik Sarkar"
+    "Adedotun Akintayo"
    ],
-   "doi": "10.1016/j.ifacol.2020.12.839"
-  },
-  "grangercausalitybasedhierarchicaltimeseriesclusteringforstateestimation": {
-   "corresponding": [
-    "Sin Yong Tan",
-    "Homagni Saha",
-    "Margarite Jacoby",
-    "Gregor P. Henze",
-    "Soumik Sarkar"
-   ],
-   "doi": "10.1016/j.ifacol.2020.12.324"
+   "doi": "10.36001/ijphm.2016.v7i4.2461"
   },
   "uasbasedplantphenotypingforresearchandbreedingapplications": {
    "corresponding": [
@@ -527,7 +525,7 @@
    ],
    "doi": "10.1016/j.ifacol.2021.11.193"
   },
-  "47plantphenomicsandartificialintelligencetogleaninformationfromplantsensingtechnologies": {
+  "plantphenomicsandartificialintelligencetogleaninformationfromplantsensingtechnologies": {
    "corresponding": [
     "Soumik Sarkar"
    ],
@@ -563,15 +561,6 @@
    ],
    "doi": "10.3389/fpls.2022.966244"
   },
-  "deepreinforcementlearningforroboticcontrolwithmultifidelitymodels": {
-   "corresponding": [
-    "David Felipe Leguizamo",
-    "Hsin-Jung Yang",
-    "Xian Yeow Lee",
-    "Soumik Sarkar"
-   ],
-   "doi": "10.1016/j.ifacol.2022.11.183"
-  },
   "fewshotdeeplearningforafmcharacterizationofsinglemoleculeinteractions": {
    "corresponding": [
     "Anwesha Sarkar"
@@ -605,7 +594,6 @@
   },
   "neuralpdesolversforirregulardomains": {
    "corresponding": [
-    "Baskar Ganapathysubramanian",
     "Adarsh Krishnamurthy"
    ],
    "doi": "10.1016/j.cad.2024.103709"
@@ -627,6 +615,12 @@
     "Rizia Bardhan"
    ],
    "doi": "10.1021/acsami.3c04260"
+  },
+  "specxaispectralinterpretabilityofdeeplearningmodels": {
+   "corresponding": [
+    "Aditya Balu"
+   ],
+   "doi": "10.21203/rs.3.rs-3276491/v1"
   },
   "predictingtheonsetofpreeclampsiabylongitudinalmonitoringofmetabolicchangesthroughoutpregnancywithramanspectroscopy": {
    "corresponding": [
@@ -659,12 +653,6 @@
     "Soumik Sarkar"
    ],
    "doi": "10.1016/j.neunet.2023.11.057"
-  },
-  "roadwayweatherchallengesilluminaterealworlddrivingbiomarkersofdementiarisk": {
-   "corresponding": [
-    "Md. Zahid Hasan"
-   ],
-   "doi": "10.1002/alz.075742"
   },
   "anlstmbasedapproachtodetecttransitiontoleanblowoutinswirlstabilizeddumpcombustionsystems": {
    "corresponding": [
@@ -870,6 +858,12 @@
    ],
    "doi": "10.1002/csc2.70098"
   },
+  "assessingtheeffectivenessofcfldonblackgramcultivationanditssocioeconomicimpactonfarmersinmalda": {
+   "corresponding": [
+    "Victor Sarkar"
+   ],
+   "doi": "10.33545/26180723.2025.v8.i6g.2069"
+  },
   "soybeanmaturitypredictionusingtwodimensionalcontourplotsfromdronebasedtimeseriesimagery": {
    "corresponding": [
     "Asheesh Kumar Singh",
@@ -898,7 +892,6 @@
   },
   "weednetafoundationmodelbasedglobaltolocalaiapproachforweedspeciesidentificationandclassification": {
    "corresponding": [
-    "Asheesh K. Singh",
     "Soumik Sarkar",
     "Arti Singh"
    ],
@@ -936,18 +929,8 @@
    ],
    "doi": "10.1016/j.trip.2026.102091"
   },
-  "datadrivenkinematicmodelinginsoftrobotssystemidentificationanduncertaintyquantification": {
-   "corresponding": [
-    "Zhanhong Jiang",
-    "Dylan Shah",
-    "Hsin-Jung Yang",
-    "Soumik Sarkar"
-   ],
-   "doi": "10.1016/j.ifacol.2025.12.225"
-  },
   "aggymanagriculturalbioticstresssimulationenvironmentforultraprecisionmanagementplanning": {
    "corresponding": [
-    "Arti Singh",
     "Asheesh Kumar Singh",
     "Soumik Sarkar"
    ],
@@ -968,7 +951,6 @@
   },
   "sewingthefutureofcottonanintegratedomicsstudycombiningnanomechanicstranscriptomicsandphenotypictraits": {
    "corresponding": [
-    "Soumik Sarkar",
     "Anwesha Sarkar"
    ],
    "doi": "10.1016/j.cpb.2026.100626"
