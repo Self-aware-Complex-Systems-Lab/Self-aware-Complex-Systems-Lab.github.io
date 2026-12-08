@@ -1,6 +1,6 @@
 {
  "source": "OpenAlex corresponding_author_ids",
- "collected": "2026-12-01",
+ "collected": "2026-12-08",
  "byTitle": {
   "faulttolerantoptimalcontrolofabuildinghvacsystem": {
    "corresponding": [
@@ -497,7 +497,7 @@
   },
   "plantphenotypingwithlimitedannotationdoingmorewithless": {
    "corresponding": [
-    "Koushik Nagasubramanian"
+    "Baskar Ganapathysubramanian"
    ],
    "doi": "10.1002/ppj2.20051"
   },
@@ -557,11 +557,12 @@
   },
   "deeplearningbasedphenotypingforgenomewideassociationstudiesofsuddendeathsyndromeinsoybean": {
    "corresponding": [
-    "Ashlyn M. Rairdin"
+    "Soumik Sarkar",
+    "Arti Singh"
    ],
    "doi": "10.3389/fpls.2022.966244"
   },
-  "fewshotdeeplearningforafmcharacterizationofsinglemoleculeinteractions": {
+  "fewshotdeeplearningforafmforcecurvecharacterizationofsinglemoleculeinteractions": {
    "corresponding": [
     "Anwesha Sarkar"
    ],

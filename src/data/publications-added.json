@@ -1080,5 +1080,24 @@
   "retrieval": [
    "auto-match:A5101953320 (Iowa State; co-authors Muhammad Arshad, Shreyan Ganguly, Tirtho Roy)"
   ]
+ },
+ {
+  "category": "preprints",
+  "categoryLabel": "Preprints",
+  "number": null,
+  "title": "3D reconstruction and phenotyping of plants in field conditions using drone-based and 360-degree panoramic imaging",
+  "authors": "Shambhavi Joshi and Ashlyn M. Rairdin and Elizabeth Tranel and Talukder Jubery and Soumik Sarkar and Asheesh K. Singh and Arti Singh and Baskar Ganapathysubramanian and Adarsh Krishnamurthy",
+  "venue": "arXiv",
+  "year": 2026,
+  "date": "2026-12-01",
+  "type": "preprint",
+  "citationsAsOfArchive": null,
+  "url": "https://doi.org/10.48550/arxiv.2612.02831",
+  "doi": "10.48550/arxiv.2612.02831",
+  "source": "OpenAlex (auto, 2026-12-08)",
+  "openalex": "https://openalex.org/W7242345896",
+  "retrieval": [
+   "auto-match:A5101953320 (Iowa State; co-authors Adarsh Krishnamurthy, Arti Singh, Asheesh K. Singh)"
+  ]
  }
 ]
