@@ -1,6 +1,6 @@
 {
  "source": "OpenAlex corresponding_author_ids",
- "collected": "2026-12-08",
+ "collected": "2026-12-15",
  "byTitle": {
   "faulttolerantoptimalcontrolofabuildinghvacsystem": {
    "corresponding": [
@@ -10,13 +10,13 @@
   },
   "distributeddecisionpropagationinmobileagentproximitynetworks": {
    "corresponding": [
-    "Asok Ray"
+    "Asok Kumar Ray"
    ],
    "doi": "10.1080/00207179.2013.782511"
   },
   "statisticalestimationofmultipleparametersviasymbolicdynamicfiltering": {
    "corresponding": [
-    "Asok Ray"
+    "Asok Kumar Ray"
    ],
    "doi": "10.1016/j.sigpro.2008.11.018"
   },
@@ -28,13 +28,13 @@
   },
   "generalizationofhilberttransformforsymbolicanalysisofnoisysignals": {
    "corresponding": [
-    "Asok Ray"
+    "Asok Kumar Ray"
    ],
    "doi": "10.1016/j.sigpro.2008.12.009"
   },
   "multisensorinformationfusionforfaultdetectioninaircraftgasturbineengines": {
    "corresponding": [
-    "Asok Ray"
+    "Asok Kumar Ray"
    ],
    "doi": "10.1177/0954410012468391"
   },
@@ -47,7 +47,7 @@
   },
   "reviewandcomparativeevaluationofsymbolicdynamicfilteringfordetectionofanomalypatterns": {
    "corresponding": [
-    "Asok Ray"
+    "Asok Kumar Ray"
    ],
    "doi": "10.1007/s11760-008-0061-8"
   },
@@ -59,7 +59,7 @@
   },
   "pathplanningingpsdeniedenvironmentsviacollectiveintelligenceofdistributedsensornetworks": {
    "corresponding": [
-    "Asok Ray"
+    "Asok Kumar Ray"
    ],
    "doi": "10.1080/00207179.2015.1110754"
   },
@@ -93,6 +93,12 @@
     "Baskar Ganapathysubramanian"
    ],
    "doi": "10.3389/fpls.2016.02066"
+  },
+  "avolttronbasedimplementationofsupervisorycontrolusinggeneralizedgossipforbuildingenergysystems": {
+   "corresponding": [
+    "Venkatesh Chinde"
+   ],
+   "doi": null
   },
   "computervisionandmachinelearningforrobustphenotypingingenomewidestudies": {
    "corresponding": [
@@ -140,6 +146,12 @@
     "Soumik Sarkar"
    ],
    "doi": "10.1080/00207179.2017.1387288"
+  },
+  "learningandvisualizinglocalizedgeometricfeaturesusing3dcnnanapplicationtomanufacturabilityanalysisofdrilledholes": {
+   "corresponding": [
+    "Soumik Sarkar"
+   ],
+   "doi": "10.48550/arxiv.1711.04851"
   },
   "adeeplearningframeworkforcausalshapetransformation": {
    "corresponding": [
@@ -210,6 +222,12 @@
    ],
    "doi": "10.1007/978-3-030-11021-5_22"
   },
+  "adatadrivenapproachtowardsintegrationofmicroclimateconditionsforpredictingbuildingenergyperformance": {
+   "corresponding": [
+    "Soumik Sarkar"
+   ],
+   "doi": null
+  },
   "occupancysensinginbuildingsareviewofdataanalyticsapproaches": {
    "corresponding": [
     "Soumik Sarkar"
@@ -250,6 +268,18 @@
    ],
    "doi": "10.1186/s13007-019-0479-8"
   },
+  "spatiotemporallyconstrainedactionspaceattacksondeepreinforcementlearningagents": {
+   "corresponding": [
+    "Soumik Sarkar"
+   ],
+   "doi": null
+  },
+  "binary2dmorphologiesofpolymerphaseseparationdatasetandpythontoolbox": {
+   "corresponding": [
+    "Viraj Shah"
+   ],
+   "doi": null
+  },
   "interpretabledeeplearningforguidedmicrostructurepropertyexplorationsinphotovoltaics": {
    "corresponding": [
     "Soumik Sarkar",
@@ -262,6 +292,12 @@
     "Tryambak Gangopadhyay"
    ],
    "doi": "10.1007/978-981-15-0536-2_13"
+  },
+  "deepreinforcementlearningforadaptivetrafficsignalcontrol": {
+   "corresponding": [
+    "Soumik Sarkar"
+   ],
+   "doi": "10.1115/dscc2019-9076"
   },
   "machinelearningapproachforprescriptiveplantbreeding": {
    "corresponding": [
@@ -292,12 +328,6 @@
     "Soumik Sarkar"
    ],
    "doi": "10.17577/ijertv8is120278"
-  },
-  "spatiotemporallyconstrainedactionspaceattacksondeepreinforcementlearningagents": {
-   "corresponding": [
-    "Soumik Sarkar"
-   ],
-   "doi": null
   },
   "computervisionandmachinelearningenabledsoybeanrootphenotypingpipeline": {
    "corresponding": [
@@ -352,6 +382,12 @@
    ],
    "doi": "10.1016/j.addma.2020.101444"
   },
+  "robustifyingreinforcementlearningagentsviaactionspaceadversarialtraining": {
+   "corresponding": [
+    "Soumik Sarkar"
+   ],
+   "doi": "10.23919/acc45564.2020.9147846"
+  },
   "automatedtrichomecountinginsoybeanusingadvancedimageprocessingtechniques": {
    "corresponding": [
     "Arti Singh"
@@ -381,6 +417,12 @@
     "Chao Liu"
    ],
    "doi": "10.1016/j.knosys.2020.106527"
+  },
+  "decentralizeddeeplearningusingmomentumacceleratedconsensus": {
+   "corresponding": [
+    "Soumik Sarkar"
+   ],
+   "doi": "10.1109/icassp39728.2021.9414564"
   },
   "interpretabledeepattentionmodelformultivariatetimeseriespredictioninbuildingenergysystems": {
    "corresponding": [
@@ -419,6 +461,12 @@
    ],
    "doi": "10.3389/frobt.2022.930486"
   },
+  "crossgradientaggregationfordecentralizedlearningfromnoniiddata": {
+   "corresponding": [
+    "Soumik Sarkar"
+   ],
+   "doi": "10.48550/arxiv.2103.02051"
+  },
   "fastinversedesignofmicrostructuresviagenerativeinvariancenetworks": {
    "corresponding": [
     "Baskar Ganapathysubramanian",
@@ -446,11 +494,23 @@
    ],
    "doi": "10.34133/2021/9834746"
   },
+  "ndsintxnanrpackageforextractinginformationfromnaturalisticdrivingdatatosupportdriverbehavioranalysesatintersections": {
+   "corresponding": [
+    "Ashirwad Barnwal"
+   ],
+   "doi": "10.48550/arxiv.2108.04346"
+  },
   "highthroughputphenotypinginsoybean": {
    "corresponding": [
     "Asheesh Kumar Singh"
    ],
    "doi": "10.1007/978-3-030-73734-4_7"
+  },
+  "nurbsdiffadifferentiableprogrammingmodulefornurbs": {
+   "corresponding": [
+    "Adarsh Krishnamurthy"
+   ],
+   "doi": "10.1016/j.cad.2022.103199"
   },
   "onconsensusoptimalitytradeoffsincollaborativedeeplearning": {
    "corresponding": [
@@ -531,6 +591,12 @@
    ],
    "doi": "10.1093/jas/skac064.022"
   },
+  "glucosecontrolsleepobesityandrealworlddriversafetyatstopintersectionsintype1diabetes": {
+   "corresponding": [
+    "Ashirwad Barnwal"
+   ],
+   "doi": "10.48550/arxiv.2207.07341"
+  },
   "multifidelitymachinelearningmodelsforstructurepropertymappingoforganicelectronics": {
    "corresponding": [
     "Baskar Ganapathysubramanian"
@@ -542,6 +608,12 @@
     "Amitangshu Mukherjee"
    ],
    "doi": "10.1007/s42421-022-00057-4"
+  },
+  "asynchronoustrainingschemesindistributedlearningwithtimedelay": {
+   "corresponding": [
+    "Chao Liu"
+   ],
+   "doi": "10.48550/arxiv.2208.13154"
   },
   "physicsawaremachinelearningsurrogatesforrealtimemanufacturingdigitaltwin": {
    "corresponding": [
@@ -562,6 +634,12 @@
    ],
    "doi": "10.3389/fpls.2022.966244"
   },
+  "neuralpdesolversforirregulardomains": {
+   "corresponding": [
+    "Adarsh Krishnamurthy"
+   ],
+   "doi": "10.1016/j.cad.2024.103709"
+  },
   "fewshotdeeplearningforafmforcecurvecharacterizationofsinglemoleculeinteractions": {
    "corresponding": [
     "Anwesha Sarkar"
@@ -580,6 +658,12 @@
    ],
    "doi": "10.1016/j.fusengdes.2023.113425"
   },
+  "specxaispectralinterpretabilityofdeeplearningmodels": {
+   "corresponding": [
+    "Aditya Balu"
+   ],
+   "doi": "10.21203/rs.3.rs-3276491/v1"
+  },
   "reinforcementlearningappliedtowastewatertreatmentprocesscontroloptimizationapproacheschallengesandpathforward": {
    "corresponding": [
     "Henry C. Croll"
@@ -592,12 +676,6 @@
     "Baskar Ganapathysubramanian"
    ],
    "doi": "10.3389/fpls.2023.1141153"
-  },
-  "neuralpdesolversforirregulardomains": {
-   "corresponding": [
-    "Adarsh Krishnamurthy"
-   ],
-   "doi": "10.1016/j.cad.2024.103709"
   },
   "systematicperformanceevaluationofreinforcementlearningalgorithmsappliedtowastewatertreatmentcontroloptimization": {
    "corresponding": [
@@ -617,12 +695,6 @@
    ],
    "doi": "10.1021/acsami.3c04260"
   },
-  "specxaispectralinterpretabilityofdeeplearningmodels": {
-   "corresponding": [
-    "Aditya Balu"
-   ],
-   "doi": "10.21203/rs.3.rs-3276491/v1"
-  },
   "predictingtheonsetofpreeclampsiabylongitudinalmonitoringofmetabolicchangesthroughoutpregnancywithramanspectroscopy": {
    "corresponding": [
     "Rizia Bardhan"
@@ -634,6 +706,12 @@
     "Adarsh Krishnamurthy"
    ],
    "doi": "10.1016/j.engappai.2023.107033"
+  },
+  "activeshooterdetectionandrobusttrackingutilizingsupplementalsyntheticdata": {
+   "corresponding": [
+    "Soumik Sarkar"
+   ],
+   "doi": "10.48550/arxiv.2309.03381"
   },
   "3dreconstructionofplantsusingprobabilisticvoxelcarving": {
    "corresponding": [
@@ -798,6 +876,12 @@
    ],
    "doi": "10.1093/pnasnexus/pgae575"
   },
+  "stitchsurfacereconstructionusingimplicitneuralrepresentationswithtopologyconstraintsandpersistenthomology": {
+   "corresponding": [
+    "Adarsh Krishnamurthy"
+   ],
+   "doi": "10.48550/arxiv.2412.18696"
+  },
   "plotlevelsatelliteimagerycansubstituteforuavsinassessingmaizephenotypesacrossmultistatefieldtrials": {
    "corresponding": [
     "James C. Schnable",
@@ -840,6 +924,12 @@
    ],
    "doi": "10.3389/fpls.2025.1554193"
   },
+  "leveragingvisionlanguagemodelsforspecializedagriculturaltasks": {
+   "corresponding": [
+    "Soumik Sarkar"
+   ],
+   "doi": "10.1109/wacv61041.2025.00616"
+  },
   "proceduralgenerationof3dmaizeplantarchitecturefromlidardata": {
    "corresponding": [
     "Adarsh Krishnamurthy",
@@ -878,6 +968,12 @@
    ],
    "doi": "10.1016/j.inffus.2025.103601"
   },
+  "scnerfnerfbasedpointcloudreconstructionusingastationarycameraforagriculturalapplications": {
+   "corresponding": [
+    "Baskar Ganapathysubramanian"
+   ],
+   "doi": "10.1109/cvprw67362.2025.00544"
+  },
   "3dmultiphaseheterogeneousmicrostructuregenerationusingconditionallatentdiffusionmodels": {
    "corresponding": [
     "Adarsh Krishnamurthy",
@@ -904,6 +1000,12 @@
    ],
    "doi": "10.1016/j.neunet.2026.108992"
   },
+  "zeroshotsimtorealtransferforreinforcementlearningbasedvisualservoingofsoftcontinuumarms": {
+   "corresponding": [
+    "Soumik Sarkar"
+   ],
+   "doi": "10.48550/arxiv.2504.16916"
+  },
   "benchmarkingscientificmachinelearningapproachesforflowpredictionaroundcomplexgeometries": {
    "corresponding": [
     "Adarsh Krishnamurthy",
@@ -917,6 +1019,14 @@
    ],
    "doi": "10.1101/2025.11.04.686618"
   },
+  "towardslargereasoningmodelsforagriculture": {
+   "corresponding": [
+    "Arti Singh",
+    "Chinmay Hegde",
+    "Soumik Sarkar"
+   ],
+   "doi": "10.48550/arxiv.2505.19259"
+  },
   "incontextadaptationofvlmsforfewshotcelldetectioninopticalmicroscopy": {
    "corresponding": [
     "Anwesha Sarkar",
@@ -929,6 +1039,12 @@
     "Souradeep Chattopadhyay"
    ],
    "doi": "10.1016/j.trip.2026.102091"
+  },
+  "crossmodallearningforcropcanopytraitestimation": {
+   "corresponding": [
+    "Soumik Sarkar"
+   ],
+   "doi": "10.48550/arxiv.2511.16031"
   },
   "aggymanagriculturalbioticstresssimulationenvironmentforultraprecisionmanagementplanning": {
    "corresponding": [
@@ -950,6 +1066,18 @@
    ],
    "doi": "10.1016/j.atech.2026.102024"
   },
+  "sagescalableagenticgroundedevaluationforcropdiseasediagnosis": {
+   "corresponding": [
+    "Soumik Sarkar"
+   ],
+   "doi": "10.48550/arxiv.2605.09768"
+  },
+  "coopocyclicofflineonlinepolicyoptimizationalgorithm": {
+   "corresponding": [
+    "Soumik Sarkar"
+   ],
+   "doi": "10.48550/arxiv.2605.18675"
+  },
   "sewingthefutureofcottonanintegratedomicsstudycombiningnanomechanicstranscriptomicsandphenotypictraits": {
    "corresponding": [
     "Anwesha Sarkar"
@@ -967,6 +1095,12 @@
     "Cody Harrison Fleming"
    ],
    "doi": "10.2139/ssrn.7019801"
+  },
+  "uncertaintyawareneuralemulationrevealsclimateresilientmaizetraitsatscale": {
+   "corresponding": [
+    "Baskar Ganapathysubramanian"
+   ],
+   "doi": null
   },
   "deeplearninganddynamicmodedecompositionforcharacterizingcombustioninstability": {
    "corresponding": [
@@ -992,6 +1126,24 @@
     "Soumik Sarkar"
    ],
    "doi": "10.3389/fsufs.2026.1924646"
+  },
+  "carryingcapacitystudiesforanaturebasedtourismdestinationintheindiansundarbans": {
+   "corresponding": [
+    "Suchandra Bardhan"
+   ],
+   "doi": null
+  },
+  "personalizedfederateddirectpreferenceoptimizationvialoraadapters": {
+   "corresponding": [
+    "Zhanhong Jiang"
+   ],
+   "doi": "10.1609/aaaiss.v10i1.43524"
+  },
+  "3dreconstructionandphenotypingofplantsinfieldconditionsusingdronebasedand360degreepanoramicimaging": {
+   "corresponding": [
+    "Adarsh Krishnamurthy"
+   ],
+   "doi": "10.48550/arxiv.2612.02831"
   }
  }
 }

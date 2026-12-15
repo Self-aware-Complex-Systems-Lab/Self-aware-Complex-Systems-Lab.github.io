@@ -1099,5 +1099,24 @@
   "retrieval": [
    "auto-match:A5101953320 (Iowa State; co-authors Adarsh Krishnamurthy, Arti Singh, Asheesh K. Singh)"
   ]
+ },
+ {
+  "category": "preprints",
+  "categoryLabel": "Preprints",
+  "number": null,
+  "title": "CropCode: Inverse Procedural Modeling of Occluded Row Crop Geometry from Sparse Multimodal Field Observations",
+  "authors": "Alloy Das and Yongyun Song and Jorge Vazquez and Talukder Zaki Jubery and Antriksh Srivastava and Muhammad Arshad and Adarsh Krishnamurthy and Soumik Sarkar and Bedřich Beneš and Baskar Ganapathysubramanian",
+  "venue": "arXiv",
+  "year": 2026,
+  "date": "2026-12-08",
+  "type": "preprint",
+  "citationsAsOfArchive": null,
+  "url": "https://doi.org/10.48550/arxiv.2612.13988",
+  "doi": "10.48550/arxiv.2612.13988",
+  "source": "OpenAlex (auto, 2026-12-15)",
+  "openalex": "https://openalex.org/W7250142147",
+  "retrieval": [
+   "auto-match:A5167988154 (Iowa State; co-authors Adarsh Krishnamurthy, Baskar Ganapathysubramanian, Muhammad Arshad)"
+  ]
  }
 ]
