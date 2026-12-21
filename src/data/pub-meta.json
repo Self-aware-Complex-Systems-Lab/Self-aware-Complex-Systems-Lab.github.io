@@ -1,6 +1,6 @@
 {
  "source": "OpenAlex corresponding_author_ids",
- "collected": "2026-12-15",
+ "collected": "2026-12-21",
  "byTitle": {
   "faulttolerantoptimalcontrolofabuildinghvacsystem": {
    "corresponding": [
@@ -1012,6 +1012,13 @@
     "Baskar Ganapathysubramanian"
    ],
    "doi": "10.1038/s44172-025-00513-3"
+  },
+  "biotrovealargecuratedimagedatasetenablingaiforbiodiversity": {
+   "corresponding": [
+    "Chinmay Hegde",
+    "Baskar Ganapathysubramanian"
+   ],
+   "doi": "10.52202/079017-3241"
   },
   "automatedseizuredetectioninanimaleegsignals": {
    "corresponding": [
