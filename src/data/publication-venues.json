@@ -96,6 +96,12 @@
    "venue": "International Conference on Artificial Intelligence and Statistics (AISTATS 2026)",
    "year": 2026,
    "evidence": "confirmed by lab (2026-10-03); Souradeep Chattopadhyay's LinkedIn post on presenting at AISTATS 2026, Tangier, Morocco"
+  },
+  "added:63": {
+   "category": "conferences",
+   "venue": "AAAI 2027 Workshop on AI in Agriculture (Agri AI), Oral",
+   "year": 2027,
+   "evidence": "arXiv comment: 'Accepted (Oral) at the Second International Workshop on AI in Agriculture (Agri AI)'; co-located with AAAI 2027 per agriai-workshop.github.io/aaai2027"
   }
  }
 }
