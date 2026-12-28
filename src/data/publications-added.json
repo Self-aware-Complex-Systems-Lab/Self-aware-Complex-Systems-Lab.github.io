@@ -1118,5 +1118,45 @@
   "retrieval": [
    "auto-match:A5167988154 (Iowa State; co-authors Adarsh Krishnamurthy, Baskar Ganapathysubramanian, Muhammad Arshad)"
   ]
+ },
+ {
+  "category": "preprints",
+  "categoryLabel": "Preprints",
+  "number": null,
+  "title": "ViBES: Learning Budgeted Multimodal Evidence Selection for Agentic Reasoning",
+  "authors": "Shreyan Ganguly and Tirtho Roy and Zhanhong Jiang and Adarsh Krishnamurthy and Soumik Sarkar",
+  "venue": "arXiv",
+  "year": 2026,
+  "date": "2026-11-29",
+  "type": "preprint",
+  "citationsAsOfArchive": null,
+  "url": "https://doi.org/10.48550/arxiv.2611.39967",
+  "doi": "10.48550/arxiv.2611.39967",
+  "source": "OpenAlex (auto, 2026-12-28)",
+  "openalex": "https://openalex.org/W7241979055",
+  "retrieval": [
+   "orcid:0000-0002-6775-9199",
+   "openalex-author:A5158521094"
+  ]
+ },
+ {
+  "category": "journals",
+  "categoryLabel": "Journal Articles",
+  "number": null,
+  "title": "Multi-Platform Self-Supervised Learning with Crossmodal Pretraining for Crop Trait Estimation from UAV and Satellite Imagery",
+  "authors": "Timilehin T. Ayanlade and Anirudha Powadi and Talukder Zaki Jubery and Baskar Ganapathysubramanian and Soumik Sarkar",
+  "venue": "Plant Phenomics",
+  "year": 2026,
+  "date": "2026-12-01",
+  "type": "article",
+  "citationsAsOfArchive": null,
+  "url": "https://doi.org/10.1016/j.plaphe.2026.100312",
+  "doi": "10.1016/j.plaphe.2026.100312",
+  "source": "OpenAlex (auto, 2026-12-28)",
+  "openalex": "https://openalex.org/W7106222668",
+  "retrieval": [
+   "orcid:0000-0002-6775-9199",
+   "openalex-author:A5158521094"
+  ]
  }
 ]

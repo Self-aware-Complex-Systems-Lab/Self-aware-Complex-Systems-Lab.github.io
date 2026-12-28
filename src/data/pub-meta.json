@@ -1,6 +1,6 @@
 {
  "source": "OpenAlex corresponding_author_ids",
- "collected": "2026-12-21",
+ "collected": "2026-12-28",
  "byTitle": {
   "faulttolerantoptimalcontrolofabuildinghvacsystem": {
    "corresponding": [
@@ -20,6 +20,12 @@
    ],
    "doi": "10.1016/j.sigpro.2008.11.018"
   },
+  "sensorfusionforfaultdetectionandclassificationindistributedphysicalprocesses": {
+   "corresponding": [
+    "Soumik Sarkar"
+   ],
+   "doi": "10.3389/frobt.2014.00016"
+  },
   "eventtriggereddecisionpropagationinproximitynetworks": {
    "corresponding": [
     "Kushal Mukherjee"
@@ -31,6 +37,12 @@
     "Asok Kumar Ray"
    ],
    "doi": "10.1016/j.sigpro.2008.12.009"
+  },
+  "optimizationofsymbolicfeatureextractionforpatternclassification": {
+   "corresponding": [
+    "Asok Kumar Ray"
+   ],
+   "doi": "10.1016/j.sigpro.2011.08.013"
   },
   "multisensorinformationfusionforfaultdetectioninaircraftgasturbineengines": {
    "corresponding": [
@@ -461,6 +473,12 @@
    ],
    "doi": "10.3389/frobt.2022.930486"
   },
+  "neuralnetworkmodelforforcepredictioninmultiprincipalelementalloys": {
+   "corresponding": [
+    "Preeti Singh"
+   ],
+   "doi": "10.1016/j.commatsci.2021.110693"
+  },
   "crossgradientaggregationfordecentralizedlearningfromnoniiddata": {
    "corresponding": [
     "Soumik Sarkar"
@@ -554,12 +572,6 @@
     "Chao Liu"
    ],
    "doi": "10.1016/j.knosys.2021.107593"
-  },
-  "plantphenotypingwithlimitedannotationdoingmorewithless": {
-   "corresponding": [
-    "Baskar Ganapathysubramanian"
-   ],
-   "doi": "10.1002/ppj2.20051"
   },
   "ahighfidelityresidentialbuildingoccupancydetectiondataset": {
    "corresponding": [
@@ -1047,11 +1059,11 @@
    ],
    "doi": "10.1016/j.trip.2026.102091"
   },
-  "crossmodallearningforcropcanopytraitestimation": {
+  "multiplatformselfsupervisedlearningwithcrossmodalpretrainingforcroptraitestimationfromuavandsatelliteimagery": {
    "corresponding": [
     "Soumik Sarkar"
    ],
-   "doi": "10.48550/arxiv.2511.16031"
+   "doi": "10.1016/j.plaphe.2026.100312"
   },
   "aggymanagriculturalbioticstresssimulationenvironmentforultraprecisionmanagementplanning": {
    "corresponding": [
@@ -1101,7 +1113,7 @@
    "corresponding": [
     "Cody Harrison Fleming"
    ],
-   "doi": "10.2139/ssrn.7019801"
+   "doi": "10.1016/j.ast.2026.114629"
   },
   "uncertaintyawareneuralemulationrevealsclimateresilientmaizetraitsatscale": {
    "corresponding": [
@@ -1145,6 +1157,12 @@
     "Zhanhong Jiang"
    ],
    "doi": "10.1609/aaaiss.v10i1.43524"
+  },
+  "vibeslearningbudgetedmultimodalevidenceselectionforagenticreasoning": {
+   "corresponding": [
+    "Soumik Sarkar"
+   ],
+   "doi": "10.48550/arxiv.2611.39967"
   },
   "3dreconstructionandphenotypingofplantsinfieldconditionsusingdronebasedand360degreepanoramicimaging": {
    "corresponding": [
